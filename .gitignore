@@ -1,0 +1,6 @@
+node_modules/
+dist/
+out/*.mp4
+assets/episodes/*/temp_upscaled/
+.env
+.DS_Store

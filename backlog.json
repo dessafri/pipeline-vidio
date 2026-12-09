@@ -1,0 +1,72 @@
+[
+  {
+    "episode_id": "auto_001_mercedes_clr",
+    "year": 1999,
+    "subject": "1999 Mercedes-Benz CLR",
+    "pillar": "Engineering Disasters & Near-Misses",
+    "angle": "The Le Mans prototype shaped like an airplane wing that flipped into the trees at 200 mph."
+  },
+  {
+    "episode_id": "auto_002_brabham_bt46b",
+    "year": 1978,
+    "subject": "1978 Brabham BT46B",
+    "pillar": "Banned Innovations",
+    "angle": "Gordon Murray's Formula 1 'Fan Car' that sucked itself to the asphalt and was banned after winning one race."
+  },
+  {
+    "episode_id": "auto_003_tyrrell_p34",
+    "year": 1976,
+    "subject": "1976 Tyrrell P34",
+    "pillar": "Banned Innovations",
+    "angle": "The six-wheeled Formula 1 car built to cheat aerodynamic drag."
+  },
+  {
+    "episode_id": "auto_004_chaparral_2j",
+    "year": 1970,
+    "subject": "1970 Chaparral 2J",
+    "pillar": "Banned Innovations",
+    "angle": "The 'Vacuum Cleaner' Can-Am car powered by a secondary snowmobile engine."
+  },
+  {
+    "episode_id": "auto_005_group_b_delta_s4",
+    "year": 1986,
+    "subject": "1986 Group B Rally (Lancia Delta S4)",
+    "pillar": "Banned Innovations",
+    "angle": "Twin-charged 500+ HP monsters too fast for human reflexes, leading to an overnight FIA ban."
+  },
+  {
+    "episode_id": "auto_006_chrysler_turbine",
+    "year": 1963,
+    "subject": "1963 Chrysler Turbine Car",
+    "pillar": "Impossible / Experimental Machines",
+    "angle": "The jet-powered family sedan that could run on tequila, diesel, or perfume."
+  },
+  {
+    "episode_id": "auto_007_mazda_787b",
+    "year": 1991,
+    "subject": "1991 Mazda 787B",
+    "pillar": "Impossible / Experimental Machines",
+    "angle": "The screaming 4-rotor Wankel engine that beat European giants at Le Mans and got banned the next season."
+  },
+  {
+    "episode_id": "auto_008_smokey_chevelle",
+    "year": 1967,
+    "subject": "1967 Smokey Yunick's 7/8 Scale Chevelle",
+    "pillar": "Impossible / Experimental Machines",
+    "angle": "How a NASCAR mechanic built a slightly shrunken car to cheat wind resistance."
+  },
+  {
+    "episode_id": "auto_009_lotus_56",
+    "year": 1968,
+    "subject": "1968 Lotus 56",
+    "pillar": "Impossible / Experimental Machines",
+    "angle": "The gas-turbine, four-wheel-drive wedge that nearly dominated the Indy 500."
+  },
+  {
+    "episode_id": "auto_010_mercedes_das",
+    "year": 2020,
+    "subject": "2020 Mercedes DAS (Dual-Axis Steering)",
+    "pillar": "Banned Innovations",
+    "angle": "The steering wheel that pulled forward and backward mid-straight to warm F1 tires before being outlawed."
+  }
+]
